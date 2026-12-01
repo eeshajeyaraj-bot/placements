@@ -1,0 +1,12 @@
+A,B=map(int,input().split())
+print(A+B)
+print(A-B)
+print(A*B)
+if A<0 or B<0:
+  c=abs(A)//abs(B)
+  d=abs(A)%abs(B)
+  print(c*-1)
+  print(d*-1)
+else:
+  print(A//B)
+  print(A%B)
