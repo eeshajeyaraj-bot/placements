@@ -1,0 +1,5 @@
+c = int(input())
+c+=5
+c*=2
+c-=3
+print(c)
